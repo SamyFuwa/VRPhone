@@ -1,35 +1,69 @@
+<p align="center"><a href="https://github.com/SamyFuwa/VRPhone/releases/latest"><img src="media/hero_es.jpg" alt="VRPhone, un móvil gratis para VRChat" width="820"></a></p>
+
 <h1 align="center">VRPhone</h1>
+
+<p align="center">
+  <a href="https://github.com/SamyFuwa/VRPhone/releases/latest"><img src="https://img.shields.io/github/v/release/SamyFuwa/VRPhone?label=Download&style=for-the-badge&color=b58cff" alt="Download"></a>
+  <a href="https://discord.gg/5HaqH2f7jj"><img src="https://img.shields.io/badge/Discord-join-8aa8ff?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://ko-fi.com/lucyloverkiss"><img src="https://img.shields.io/badge/Ko--fi-support-ff8fb1?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi"></a>
+</p>
 
 <p align="center"><a href="README.md">English</a> | <a href="README.ja.md">日本語</a> | <b>Español</b></p>
 
-<p align="center"><img src="media/vrphone_en.png" alt="VRPhone" width="820"></p>
+**Un móvil para VRChat, gratis.** Tiene sus propias apps y un gato viviendo dentro. En VR lo llevas en la muñeca y sin gafas flota en tu pantalla.
 
-Un móvil para VRChat, con sus propias apps y un gato viviendo dentro. En VR lo llevas en la muñeca y sin gafas flota en tu pantalla.
+<p align="center"><img src="media/preview.gif" alt="El móvil: inicio, Gotchi comiendo, Snappy y Tuney" width="260"></p>
 
-**[Descargar VRPhone](https://github.com/SamyFuwa/VRPhone/releases/latest)** para Windows, gratis.
+## Qué hace
 
-## Qué lleva
+|   |   |
+|:---:|:---:|
+| <img src="media/gotchi_es.jpg" alt="Gotchi" width="400"><br><b>Gotchi:</b> un gato al que dar de comer, vestir y con el que jugar | <img src="media/chatty_es.jpg" alt="Chatty" width="400"><br><b>Chatty:</b> chats, grupos y notas de voz |
+| <img src="media/snappy_es.jpg" alt="Snappy y Chirpy" width="400"><br><b>Snappy y Chirpy:</b> fotos, historias y mensajes cortos | <img src="media/tuney_es.jpg" alt="Tuney" width="400"><br><b>Tuney:</b> el Spotify que suena en tu PC, sin entrar con tu cuenta |
+| <img src="media/fotos_es.jpg" alt="Cámara y Galería" width="400"><br><b>Cámara y Galería:</b> los mandos de la cámara de VRChat y tus fotos | <img src="media/plan_es.jpg" alt="Calendario" width="400"><br><b>Calendario:</b> quedadas con aviso |
 
-- **Gotchi**: un gato al que dar de comer, vestir y con el que jugar
-- **Cámara, Galería y Calendario**: abre la cámara de VRChat y usa sus mandos, mira tus fotos de VRChat y organiza quedadas
-- **Tuney**: ve y maneja el Spotify que suena en tu PC, sin entrar con tu cuenta
-- **Chatty, Snappy y Chirpy**: chats, fotos y mensajes cortos con tus amistades
-- **Koi**: conocer gente. Solo para mayores de 18
+- **Koi**: conocer gente en VRChat. Solo para mayores de 18.
+- **En VR y sin gafas**: en el dorso de la muñeca con SteamVR, o en tu pantalla con **F8**.
+- **Tus amistades de VRChat**: encuentra a quienes también están en VRPhone.
+- **A tu gusto**: cambia el fondo, el tono y el aspecto del gato.
+- **Español, inglés y japonés**: usa el idioma de tu sistema.
 
-## Para empezar
+## Cómo se usa
 
-1. Abre el instalador. Windows puede avisar de «editor desconocido» porque no está firmado: Más información y Ejecutar de todas formas.
+1. [Descarga el instalador](https://github.com/SamyFuwa/VRPhone/releases/latest) y ábrelo.
 2. Sin gafas, **F8** saca y guarda el móvil. En VR, abre SteamVR y mírate el dorso de la muñeca.
 3. Para los mandos de la cámara, activa OSC en VRChat: menú circular, Opciones, OSC.
 
-Chatty, Snappy, Chirpy y Koi necesitan cuenta y, de momento, se entra **con invitación** de alguien que ya esté dentro. Lo demás funciona sin cuenta.
+> [!IMPORTANT]
+> Chatty, Snappy, Chirpy y Koi necesitan cuenta y, de momento, se entra **con invitación** de alguien que ya esté dentro. Lo demás funciona sin cuenta.
 
-Está en español, inglés y japonés. Las novedades salen en Ajustes, Actualizaciones.
+## Capturas
+
+|   |   |   |   |
+|:---:|:---:|:---:|:---:|
+| <img src="media/app_inicio_es.png" alt="Inicio" width="200"><br>Inicio | <img src="media/app_jugar_es.png" alt="Minijuegos" width="200"><br>Minijuegos | <img src="media/app_chatty_es.png" alt="Chatty" width="200"><br>Chatty | <img src="media/app_koi_es.png" alt="Koi" width="200"><br>Koi |
+
+<sub>Las amistades y los mundos de las imágenes son inventados.</sub>
+
+## Descarga
+
+Descarga `VRPhone-…-setup.exe` desde [Releases](https://github.com/SamyFuwa/VRPhone/releases/latest). Se instala solo para tu usuario. Windows puede avisar de «editor desconocido» porque la app no está firmada: pulsa **Más información** y **Ejecutar de todas formas**. Las versiones nuevas salen en Ajustes, Actualizaciones.
 
 ## Tus datos
 
-Tus fotos, tu calendario y tu Gotchi se quedan en tu PC. Si creas una cuenta, al servidor de VRPhone van tu perfil, lo que publicas o envías, si estás en línea y en qué mundo (tú eliges quién lo ve) y unos códigos cifrados para saber qué amistades de VRChat están también aquí. Al escuchar una canción que te mandan, se busca su título en ListenBrainz. VRPhone nunca ve tu contraseña de VRChat.
+- **Solo en tu PC**: tus fotos, tu calendario y tu Gotchi.
+- **En el servidor de VRPhone, si creas una cuenta**: tu perfil, lo que publicas o envías, si estás en línea y en qué mundo (tú eliges quién lo ve) y unos códigos cifrados para saber qué amistades de VRChat están también aquí.
+- **ListenBrainz**: al escuchar una canción que te mandan, se busca allí su título.
+- VRPhone nunca ve tu contraseña de VRChat.
 
-¿Un fallo o una idea? Ajustes, Ideas y fallos.
+## Requisitos
+
+- Windows 10 (2004 o posterior) o Windows 11, de 64 bits
+- SteamVR, para usarlo en VR
+- La app de Spotify para Windows, para Tuney
+
+## Apoyo
+
+VRPhone es gratis. Si te gusta, puedes apoyarlo en [Ko-fi](https://ko-fi.com/lucyloverkiss). Para pedir ayuda, entra en [Discord](https://discord.gg/5HaqH2f7jj). ¿Un fallo o una idea? Ajustes, Ideas y fallos.
 
 <sub>VRPhone es un proyecto de fans, sin relación con VRChat ni con Spotify.</sub>

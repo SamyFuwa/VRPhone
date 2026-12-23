@@ -1,33 +1,69 @@
+<p align="center"><a href="https://github.com/SamyFuwa/VRPhone/releases/latest"><img src="media/hero_ja.jpg" alt="VRPhone、VRChatで使える無料のスマホ" width="820"></a></p>
+
 <h1 align="center">VRPhone</h1>
+
+<p align="center">
+  <a href="https://github.com/SamyFuwa/VRPhone/releases/latest"><img src="https://img.shields.io/github/v/release/SamyFuwa/VRPhone?label=Download&style=for-the-badge&color=b58cff" alt="Download"></a>
+  <a href="https://discord.gg/5HaqH2f7jj"><img src="https://img.shields.io/badge/Discord-join-8aa8ff?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://ko-fi.com/lucyloverkiss"><img src="https://img.shields.io/badge/Ko--fi-support-ff8fb1?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi"></a>
+</p>
 
 <p align="center"><a href="README.md">English</a> | <b>日本語</b> | <a href="README.es.md">Español</a></p>
 
-<p align="center"><img src="media/vrphone_ja.png" alt="VRPhone" width="820"></p>
+**VRChatで使える無料のスマホです。** 専用アプリが入っていて、中にはネコが住んでいます。VRでは手首に、デスクトップでは画面の上に表示されます。
 
-VRChatで使えるスマホです。専用アプリが入っていて、中にはネコが住んでいます。VRでは手首に、デスクトップでは画面の上に表示されます。
+<p align="center"><img src="media/preview.gif" alt="ホーム画面、Gotchiのごはん、Snappy、Tuney" width="260"></p>
 
-**[VRPhoneをダウンロード](https://github.com/SamyFuwa/VRPhone/releases/latest)**（Windows、無料）
+## できること
 
-## 入っているアプリ
+|   |   |
+|:---:|:---:|
+| <img src="media/gotchi_ja.jpg" alt="Gotchi" width="400"><br><b>Gotchi：</b> ごはん、着がえ、いっしょに遊べるネコ | <img src="media/chatty_ja.jpg" alt="Chatty" width="400"><br><b>Chatty：</b> チャット、グループ、ボイスメモ |
+| <img src="media/snappy_ja.jpg" alt="SnappyとChirpy" width="400"><br><b>SnappyとChirpy：</b> 写真、ストーリー、短い投稿 | <img src="media/tuney_ja.jpg" alt="Tuney" width="400"><br><b>Tuney：</b> PCで流れているSpotifyを操作。ログイン不要 |
+| <img src="media/fotos_ja.jpg" alt="カメラとギャラリー" width="400"><br><b>カメラとギャラリー：</b> VRChatのカメラ操作と撮った写真 | <img src="media/plan_ja.jpg" alt="カレンダー" width="400"><br><b>カレンダー：</b> 集まる約束とお知らせ |
 
-- **Gotchi**：ごはんをあげたり、着がえさせたり、いっしょに遊べるネコ
-- **カメラ、ギャラリー、カレンダー**：VRChatのカメラの操作、撮った写真、集まる約束
-- **Tuney**：PCで流れているSpotifyの表示と操作。ログイン不要
-- **Chatty、Snappy、Chirpy**：フレンドとのチャット、写真、短い投稿
-- **Koi**：出会いのアプリ。18歳以上限定
+- **Koi**：VRChatでの出会いのアプリ。18歳以上限定です。
+- **VRでもデスクトップでも**：SteamVRでは手首の外側に、デスクトップでは **F8** で画面に表示。
+- **VRChatのフレンド**：VRPhoneを使っているフレンドを見つけます。
+- **自分好みに**：壁紙、着信音、ネコの見た目を変えられます。
+- **日本語、英語、スペイン語**：システムの言語に合わせて表示します。
 
-## はじめかた
+## 使いかた
 
-1. インストーラーを実行します。署名がないため、Windowsの警告が出ることがあります。「詳細情報」から「実行」を選んでください。
+1. [インストーラーをダウンロード](https://github.com/SamyFuwa/VRPhone/releases/latest)して実行します。
 2. デスクトップでは **F8** で表示と非表示を切り替えます。VRではSteamVRを起動し、手首の外側を見てください。
 3. カメラの操作には、VRChatのアクションメニューのOptionsでOSCをオンにしてください。
 
-Chatty、Snappy、Chirpy、Koiにはアカウントが必要です。今のところ、すでに使っている人からの**招待制**です。ほかのアプリはアカウントなしで使えます。
+> [!IMPORTANT]
+> Chatty、Snappy、Chirpy、Koiにはアカウントが必要です。今のところ、すでに使っている人からの**招待制**です。ほかのアプリはアカウントなしで使えます。
 
-日本語、英語、スペイン語に対応しています。アップデートは設定に表示されます。
+## スクリーンショット
+
+|   |   |   |   |
+|:---:|:---:|:---:|:---:|
+| <img src="media/app_inicio_ja.png" alt="ホーム" width="200"><br>ホーム | <img src="media/app_jugar_ja.png" alt="ミニゲーム" width="200"><br>ミニゲーム | <img src="media/app_chatty_ja.png" alt="Chatty" width="200"><br>Chatty | <img src="media/app_koi_ja.png" alt="Koi" width="200"><br>Koi |
+
+<sub>画像のフレンドやワールドは架空のものです。</sub>
+
+## ダウンロード
+
+[Releases](https://github.com/SamyFuwa/VRPhone/releases/latest)から `VRPhone-…-setup.exe` をダウンロードしてください。今のユーザーだけにインストールされます。署名がないため、Windowsの警告が出ることがあります。「**詳細情報**」から「**実行**」を選んでください。新しいバージョンは設定のアップデートに表示されます。
 
 ## データについて
 
-写真、カレンダー、GotchiのデータはPCの中だけに保存されます。アカウントを作ると、プロフィール、投稿や送信の内容、オンライン状態と今いるワールド（見せる相手は選べます）、VRChatのフレンドを見つけるための変換済みコードがVRPhoneのサーバーに送られます。送られてきた曲を再生するときは、曲名をListenBrainzで検索します。VRChatのパスワードをVRPhoneが見ることはありません。
+- **PCの中だけに保存**：写真、カレンダー、Gotchiのデータ。
+- **アカウントを作った場合にVRPhoneのサーバーへ送られるもの**：プロフィール、投稿や送信の内容、オンライン状態と今いるワールド（見せる相手は選べます）、VRChatのフレンドを見つけるための変換済みコード。
+- **ListenBrainz**：送られてきた曲を再生するときに、曲名を検索します。
+- VRChatのパスワードをVRPhoneが見ることはありません。
+
+## 動作環境
+
+- Windows 10（2004以降）またはWindows 11、64ビット
+- VRで使う場合はSteamVR
+- Tuneyを使う場合はWindows版Spotifyアプリ
+
+## サポート
+
+VRPhoneは無料です。気に入ったら[Ko-fi](https://ko-fi.com/lucyloverkiss)で応援できます。困ったときは[Discord](https://discord.gg/5HaqH2f7jj)へどうぞ。不具合やアイデアは、アプリの設定からも送れます。
 
 <sub>VRPhoneはファンによる非公式プロジェクトで、VRChatおよびSpotifyとは関係ありません。</sub>
