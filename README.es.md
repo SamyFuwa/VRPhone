@@ -23,6 +23,8 @@
 | <img src="media/fotos_es.jpg" alt="Cámara y Galería" width="400"><br><b>Cámara y Galería:</b> los mandos de la cámara de VRChat y tus fotos | <img src="media/plan_es.jpg" alt="Calendario" width="400"><br><b>Calendario:</b> quedadas con aviso |
 
 - **Koi**: conocer gente en VRChat. Solo para mayores de 18.
+- **Traducción**: lo que escriben los demás sale en tu idioma, traducido en tu PC.
+- **Reloj**: toca la hora y tienes alarmas, cronómetro, temporizador y hora mundial.
 - **En VR y sin gafas**: en el dorso de la muñeca con SteamVR, o en tu pantalla con **F8**.
 - **Tus amistades de VRChat**: encuentra a quienes también están en VRPhone.
 - **A tu gusto**: cambia el fondo, el tono y el aspecto del gato.
@@ -52,8 +54,9 @@ Descarga `VRPhone-…-setup.exe` desde [Releases](https://github.com/SamyFuwa/VR
 ## Tus datos
 
 - **Solo en tu PC**: tus fotos, tu calendario y tu Gotchi.
-- **En el servidor de VRPhone, si creas una cuenta**: tu perfil, lo que publicas o envías, si estás en línea y en qué mundo (tú eliges quién lo ve) y unos códigos cifrados para saber qué amistades de VRChat están también aquí.
+- **En el servidor de VRPhone, si creas una cuenta**: tu perfil, lo que publicas o envías, si estás en línea y en qué mundo (tú eliges qué gente lo ve; quien administra VRPhone siempre puede verlo) y unos códigos cifrados para saber qué amistades de VRChat están también aquí.
 - **ListenBrainz**: al escuchar una canción que te mandan, se busca allí su título.
+- **Traducción**: los mensajes se traducen en tu PC y no se mandan a ningún sitio. Cada idioma se descarga una vez, de los modelos públicos de Mozilla.
 - VRPhone nunca ve tu contraseña de VRChat.
 
 ## Requisitos

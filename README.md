@@ -23,6 +23,8 @@
 | <img src="media/fotos_en.jpg" alt="Camera and Gallery" width="400"><br><b>Camera and Gallery:</b> VRChat's camera controls and your photos | <img src="media/plan_en.jpg" alt="Calendar" width="400"><br><b>Calendar:</b> meetups with a reminder |
 
 - **Koi**: meet people on VRChat. Adults only (18+).
+- **Translation**: what others write shows up in your language, translated on your PC.
+- **Clock**: tap the time for alarms, stopwatch, timer and world clock.
 - **In VR and on desktop**: on the back of your wrist with SteamVR, or on your screen with **F8**.
 - **Your VRChat friends**: it finds which of them are on VRPhone too.
 - **Yours**: change the wallpaper, the ringtone and the look of your cat.
@@ -52,8 +54,9 @@ Get `VRPhone-…-setup.exe` from [Releases](https://github.com/SamyFuwa/VRPhone/
 ## Your data
 
 - **On your PC only**: your photos, calendar and Gotchi.
-- **On the VRPhone server, if you create an account**: your profile, what you post or send, whether you're online and the world you're in (you choose who sees that), and scrambled codes used to find which of your VRChat friends are here too.
+- **On the VRPhone server, if you create an account**: your profile, what you post or send, whether you're online and the world you're in (you choose which people see that; whoever runs VRPhone always can), and scrambled codes used to find which of your VRChat friends are here too.
 - **ListenBrainz**: playing a song a friend sent looks up its title there.
+- **Translation**: messages are translated on your PC and sent nowhere. Each language is downloaded once from Mozilla's public models.
 - VRPhone never sees your VRChat password.
 
 ## Requirements
