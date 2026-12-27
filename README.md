@@ -27,6 +27,7 @@
 - **Clock**: tap the time for alarms, stopwatch, timer and world clock.
 - **In VR and on desktop**: on the back of your wrist with SteamVR, or on your screen with **F8**.
 - **Play together**: four in a row, tic-tac-toe, battleships, pairs and penalties, with a friend or with a code.
+- **Group games**: rooms for up to 8 people to draw and guess, throw the hot potato, answer a quiz or play cards.
 - **Your VRChat friends**: it finds which of them are on VRPhone too.
 - **Yours**: change the wallpaper, the ringtone and the look of your cat.
 - **English, Japanese and Spanish**: it picks your system's language.
@@ -44,6 +45,7 @@
 |   |   |   |   |
 |:---:|:---:|:---:|:---:|
 | <img src="media/app_inicio_en.png" alt="Home" width="200"><br>Home | <img src="media/app_jugar_en.png" alt="Mini-games" width="200"><br>Mini-games | <img src="media/app_chatty_en.png" alt="Chatty" width="200"><br>Chatty | <img src="media/app_koi_en.png" alt="Koi" width="200"><br>Koi |
+| <img src="media/app_dib_en.png" alt="Draw and guess" width="200"><br>Draw and guess | <img src="media/app_pat_en.png" alt="Hot potato" width="200"><br>Hot potato | <img src="media/app_pre_en.png" alt="Quick quiz" width="200"><br>Quick quiz | <img src="media/app_col_en.png" alt="Colors" width="200"><br>Colors |
 
 <sub>The pictures use made-up friends and worlds.</sub>
 
@@ -54,7 +56,7 @@ Get `VRPhone-…-setup.exe` from [Releases](https://github.com/SamyFuwa/VRPhone/
 ## Your data
 
 - **On your PC only**: your photos, your calendar and your Gotchi's progress.
-- **On the VRPhone server, if you create an account**: your profile, what you post or send, how your Gotchi looks (friends can visit it), your matches, whether you're online and the world you're in (you choose which people see that; whoever runs VRPhone always can), and scrambled codes used to find which of your VRChat friends are here too.
+- **On the VRPhone server, if you create an account**: your profile, what you post or send, how your Gotchi looks (friends can visit it), your matches (what you draw or type in a room is deleted when the game ends), whether you're online and the world you're in (you choose which people see that; whoever runs VRPhone always can), and scrambled codes used to find which of your VRChat friends are here too.
 - **ListenBrainz**: playing a song a friend sent looks up its title there.
 - **Translation**: messages are translated on your PC and sent nowhere. Each language is downloaded once from Mozilla's public models.
 - VRPhone never sees your VRChat password.

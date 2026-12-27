@@ -27,6 +27,7 @@
 - **Reloj**: toca la hora y tienes alarmas, cronómetro, temporizador y hora mundial.
 - **En VR y sin gafas**: en el dorso de la muñeca con SteamVR, o en tu pantalla con **F8**.
 - **Jugar con gente**: cuatro en raya, tres en raya, barquitos, parejas y penaltis, con un amigo o con un código.
+- **Juegos en grupo**: salas de hasta 8 personas para dibujar y adivinar, lanzar la patata caliente, responder preguntas o jugar a las cartas.
 - **Tus amistades de VRChat**: encuentra a quienes también están en VRPhone.
 - **A tu gusto**: cambia el fondo, el tono y el aspecto del gato.
 - **Español, inglés y japonés**: usa el idioma de tu sistema.
@@ -44,6 +45,7 @@
 |   |   |   |   |
 |:---:|:---:|:---:|:---:|
 | <img src="media/app_inicio_es.png" alt="Inicio" width="200"><br>Inicio | <img src="media/app_jugar_es.png" alt="Minijuegos" width="200"><br>Minijuegos | <img src="media/app_chatty_es.png" alt="Chatty" width="200"><br>Chatty | <img src="media/app_koi_es.png" alt="Koi" width="200"><br>Koi |
+| <img src="media/app_dib_es.png" alt="Dibuja y adivina" width="200"><br>Dibuja y adivina | <img src="media/app_pat_es.png" alt="Patata caliente" width="200"><br>Patata caliente | <img src="media/app_pre_es.png" alt="Preguntas rápidas" width="200"><br>Preguntas rápidas | <img src="media/app_col_es.png" alt="Colores" width="200"><br>Colores |
 
 <sub>Las amistades y los mundos de las imágenes son inventados.</sub>
 
@@ -54,7 +56,7 @@ Descarga `VRPhone-…-setup.exe` desde [Releases](https://github.com/SamyFuwa/VR
 ## Tus datos
 
 - **Solo en tu PC**: tus fotos, tu calendario y el progreso de tu Gotchi.
-- **En el servidor de VRPhone, si creas una cuenta**: tu perfil, lo que publicas o envías, cómo es tu Gotchi (tus amigos pueden visitarlo), tus partidas, si estás en línea y en qué mundo (tú eliges qué gente lo ve; quien administra VRPhone siempre puede verlo) y unos códigos cifrados para saber qué amistades de VRChat están también aquí.
+- **En el servidor de VRPhone, si creas una cuenta**: tu perfil, lo que publicas o envías, cómo es tu Gotchi (tus amigos pueden visitarlo), tus partidas (lo que dibujas o escribes en una sala se borra al acabar), si estás en línea y en qué mundo (tú eliges qué gente lo ve; quien administra VRPhone siempre puede verlo) y unos códigos cifrados para saber qué amistades de VRChat están también aquí.
 - **ListenBrainz**: al escuchar una canción que te mandan, se busca allí su título.
 - **Traducción**: los mensajes se traducen en tu PC y no se mandan a ningún sitio. Cada idioma se descarga una vez, de los modelos públicos de Mozilla.
 - VRPhone nunca ve tu contraseña de VRChat.
