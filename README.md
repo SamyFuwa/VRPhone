@@ -20,12 +20,13 @@
 |:---:|:---:|
 | <img src="media/gotchi_en.jpg" alt="Gotchi" width="400"><br><b>Gotchi:</b> a cat to feed, dress and play with | <img src="media/chatty_en.jpg" alt="Chatty" width="400"><br><b>Chatty:</b> chats, groups and voice notes |
 | <img src="media/snappy_en.jpg" alt="Snappy and Chirpy" width="400"><br><b>Snappy and Chirpy:</b> photos, stories and short posts | <img src="media/tuney_en.jpg" alt="Tuney" width="400"><br><b>Tuney:</b> the Spotify playing on your PC, without signing in |
-| <img src="media/fotos_en.jpg" alt="Camera and Gallery" width="400"><br><b>Camera and Gallery:</b> VRChat's camera controls and your photos | <img src="media/plan_en.jpg" alt="Calendar" width="400"><br><b>Calendar:</b> meetups with a reminder |
+| <img src="media/juegos_en.jpg" alt="Games" width="400"><br><b>Games:</b> mini-games, a café to run, and matches against friends | <img src="media/plan_en.jpg" alt="Calendar and Gallery" width="400"><br><b>Calendar and Gallery:</b> meetups with a reminder, and your photos |
 
 - **Koi**: meet people on VRChat. Adults only (18+).
 - **Translation**: what others write shows up in your language, translated on your PC.
 - **Clock**: tap the time for alarms, stopwatch, timer and world clock.
 - **In VR and on desktop**: on the back of your wrist with SteamVR, or on your screen with **F8**.
+- **Play together**: four in a row, tic-tac-toe, battleships, pairs and penalties, with a friend or with a code.
 - **Your VRChat friends**: it finds which of them are on VRPhone too.
 - **Yours**: change the wallpaper, the ringtone and the look of your cat.
 - **English, Japanese and Spanish**: it picks your system's language.
@@ -33,11 +34,10 @@
 ## How to use it
 
 1. [Download the installer](https://github.com/SamyFuwa/VRPhone/releases/latest) and run it.
-2. On desktop, press **F8** to show or hide the phone. In VR, open SteamVR and look at the back of your wrist.
-3. For the camera controls, turn on OSC in VRChat: Action Menu, Options, OSC.
+2. On desktop, press **F8** to show the phone, small or full size, and **F9** to put it away. In VR, open SteamVR and look at the back of your wrist.
 
 > [!IMPORTANT]
-> Chatty, Snappy, Chirpy and Koi need an account, and for now accounts are **by invitation** from someone already in. Everything else works without one.
+> Chatty, Snappy, Chirpy, Koi and playing with others need a free account, made in the app. A friend code is optional. Everything else works without one.
 
 ## Screenshots
 
@@ -53,8 +53,8 @@ Get `VRPhone-…-setup.exe` from [Releases](https://github.com/SamyFuwa/VRPhone/
 
 ## Your data
 
-- **On your PC only**: your photos, calendar and Gotchi.
-- **On the VRPhone server, if you create an account**: your profile, what you post or send, whether you're online and the world you're in (you choose which people see that; whoever runs VRPhone always can), and scrambled codes used to find which of your VRChat friends are here too.
+- **On your PC only**: your photos, your calendar and your Gotchi's progress.
+- **On the VRPhone server, if you create an account**: your profile, what you post or send, how your Gotchi looks (friends can visit it), your matches, whether you're online and the world you're in (you choose which people see that; whoever runs VRPhone always can), and scrambled codes used to find which of your VRChat friends are here too.
 - **ListenBrainz**: playing a song a friend sent looks up its title there.
 - **Translation**: messages are translated on your PC and sent nowhere. Each language is downloaded once from Mozilla's public models.
 - VRPhone never sees your VRChat password.
